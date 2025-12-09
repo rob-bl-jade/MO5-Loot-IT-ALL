@@ -1,7 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://btkjymc78ap8d"]
+[gd_scene load_steps=5 format=3 uid="uid://btkjymc78ap8d"]
 
 [ext_resource type="PackedScene" uid="uid://dmv50krf4bo5r" path="res://lessons/ship.tscn" id="2_2j1u5"]
 [ext_resource type="PackedScene" uid="uid://bxfevggvxo634" path="res://assets/background/space_background.tscn" id="3_e6xy1"]
+[ext_resource type="PackedScene" uid="uid://dy5y3hr4yh2ky" path="res://lessons/health_pack.tscn" id="3_etm7e"]
+[ext_resource type="PackedScene" uid="uid://4clsvdvuyocx" path="res://lessons/gem.tscn" id="4_4rc43"]
 
 [node name="Level" type="Node2D"]
 
@@ -9,3 +11,23 @@
 position = Vector2(946, 546)
 
 [node name="SpaceBackground" parent="." instance=ExtResource("3_e6xy1")]
+
+[node name="Healthpack" parent="." instance=ExtResource("3_etm7e")]
+position = Vector2(447, 818)
+
+[node name="Healthpack2" parent="." instance=ExtResource("3_etm7e")]
+position = Vector2(827, 781)
+
+[node name="Healthpack3" parent="." instance=ExtResource("3_etm7e")]
+position = Vector2(1294, 614)
+
+[node name="Healthpack4" parent="." instance=ExtResource("3_etm7e")]
+position = Vector2(792, 247)
+
+[node name="Gem" parent="." instance=ExtResource("4_4rc43")]
+
+[node name="Gem2" parent="." instance=ExtResource("4_4rc43")]
+position = Vector2(486, 404)
+
+[node name="Gem3" parent="." instance=ExtResource("4_4rc43")]
+position = Vector2(904, 366)
